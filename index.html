@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17352D">
+
+    <title>تسجيل سكان العمارة | Inscription des résidents</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="registration-container">
+
+        <header class="header">
+            <div class="building-icon">⌂</div>
+
+            <h1>فضاء سكان العمارة</h1>
+            <h2>Espace des résidents</h2>
+
+            <p>استمارة التسجيل</p>
+            <p>Formulaire d'inscription</p>
+        </header>
+
+        <form id="registrationForm">
+
+            <div class="form-group">
+                <label for="fullName">
+                    الاسم واللقب / Nom et prénom
+                </label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="أدخل الاسم واللقب / Saisissez votre nom"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="floor">
+                    الطابق / Étage
+                </label>
+
+                <select id="floor" name="floor" required>
+                    <option value="">اختر الطابق / Choisir l'étage</option>
+                    <option value="1">الطابق الأول / 1er étage</option>
+                    <option value="2">الطابق الثاني / 2e étage</option>
+                    <option value="3">الطابق الثالث / 3e étage</option>
+                    <option value="4">الطابق الرابع / 4e étage</option>
+                    <option value="5">الطابق الخامس / 5e étage</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="apartment">
+                    رقم الشقة / Numéro d'appartement
+                </label>
+
+                <select id="apartment" name="apartment" required disabled>
+                    <option value="">اختر الطابق أولاً / Choisir l'étage d'abord</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">
+                    رقم الهاتف / Numéro de téléphone
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="05 XX XX XX XX"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="hasWhatsApp">
+                    هل رقم هاتفك مرتبط بحساب واتساب؟ / Votre numéro est-il lié à WhatsApp ?
+                </label>
+
+                <select id="hasWhatsApp" name="hasWhatsApp" required>
+                    <option value="">اختر / Choisir</option>
+                    <option value="oui">نعم / Oui</option>
+                    <option value="non">لا / Non</option>
+                </select>
+
+                <p id="whatsappWarning" style="display:none; color:#ffb4a2; font-size:14px; margin-top:8px; line-height:1.6;">
+                    ⚠️ للانضمام إلى مجموعة العمارة، يجب أن يكون رقمك مرتبطاً بواتساب.<br>
+                    Veuillez installer WhatsApp puis revenir.
+                </p>
+            </div>
+
+            <button type="submit">
+                إرسال طلب التسجيل / Envoyer
+            </button>
+
+        </form>
+
+        <footer>
+            <p>
+                تخضع جميع طلبات الانضمام للمراجعة والموافقة.
+            </p>
+
+            <p>
+                Toutes les demandes sont soumises à vérification et approbation.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

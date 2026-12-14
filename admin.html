@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: linear-gradient(145deg, #102820, #25483b, #102820);
+    font-family: 'Amiri', serif;
+    color: #f5eddf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+.registration-container {
+    width: 100%;
+    max-width: 460px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(220, 195, 145, 0.45);
+    border-radius: 22px;
+    padding: 30px 24px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(14px);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.building-icon {
+    font-size: 42px;
+    color: #d7b978;
+    margin-bottom: 8px;
+}
+
+.header h1 {
+    font-size: 29px;
+    color: #e5c88d;
+    margin-bottom: 2px;
+}
+
+.header h2 {
+    direction: ltr;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #f5eddf;
+}
+
+.header p {
+    font-size: 16px;
+    color: #e2d8c5;
+    margin-top: 5px;
+}
+
+.header p:last-child {
+    direction: ltr;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 18px;
+    color: #e5c88d;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 14px;
+    border: 1px solid rgba(229, 200, 141, 0.4);
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    outline: none;
+}
+
+input::placeholder {
+    color: #c9c2b6;
+    opacity: 1;
+}
+
+select:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+select option {
+    background: #17352d;
+    color: white;
+}
+
+input:focus,
+select:focus {
+    border-color: #d7b978;
+    box-shadow: 0 0 0 2px rgba(215, 185, 120, 0.15);
+}
+
+button {
+    width: 100%;
+    min-height: 54px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e1c58b, #b8923f);
+    color: #17352d;
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+footer {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(229, 200, 141, 0.25);
+    text-align: center;
+    color: #ded5c6;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer p:last-child {
+    direction: ltr;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+@media (max-width: 380px) {
+    .registration-container {
+        padding: 24px 17px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+}
